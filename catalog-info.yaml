@@ -4,7 +4,7 @@ metadata:
   name: "Second-service-from-backstage-template"
   description: .NET Hello World service ready for ECS deployment
   annotations:
-    github.com/project-slug: nagmanijobs/Second-service-from-backstage-template
+    github.com/project-slug: nagmanijobs/second-service-backstage
 spec:
   type: service
   owner: user:guest
